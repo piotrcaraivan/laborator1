@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+
+# Virtual env
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs/temp
+*.log
+*.tmp
+*.bak
+
+# Data files
+data/*.csv
+data/*.xlsx
+data/*.pkl
+processed_data.csv
+processed_*.csv
+
+# Binary files 
+*.pkl
+
+# Documents
+*.docx
+
+# Keep README, scripts, src etc.
